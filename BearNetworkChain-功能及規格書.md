@@ -1,8 +1,8 @@
 # BearNetworkChain 功能規格書
 **BNES v1.1 Semantic Locked Edition**
 
-**文件級別**：CANONICAL SPECIFICATION
-**語義來源**：Machine-Checkable Blockchain Execution Specification v1.1
+**文件級別**：CANONICAL SPECIFICATION  
+**語義來源**：Machine-Checkable Blockchain Execution Specification v1.1  
 **設計前提**：本規格書受限於 BNES 第 0 節語義鎖定層約束。所有引擎、流程皆須不悖於 Determinism（確定性）、Zero-Allocation（零記憶體分配）及 $O(1)$ 原則。
 
 ---
@@ -64,11 +64,11 @@ BearNetworkChain 為了最大化兼容以太坊標準工具鏈，實施以下 RL
 
 ## 5. IPFS CID 綁定共識及配置要領
 
-* **CID 綁定**：貢獻者於交易中提交 `ArchiveContribution` 結構，包含 CID、容量與預期存續時間。
-* **驗證方式**：採用純函數驗證邏輯，結合資料存在性證明、ECDSA 數位簽名及 Merkle Proof。
-* **配置要領**：
-    1.  CID 驗證需在交易 Mined 之前完成緩存，避免網路 I/O 延遲干擾共識時序。
-    2.  貢獻積分僅能轉化為 **GammaBonus**，不與金融價值直接錨定。
+1.  **CID 綁定**：貢獻者於交易中提交 `ArchiveContribution` 結構，包含 CID、容量與預期存續時間。
+2.  **驗證方式**：採用純函數驗證邏輯，結合資料存在性證明、ECDSA 數位簽名及 Merkle Proof。
+3.  **配置要領**：
+    * CID 驗證需在交易 Mined 之前完成緩存，避免網路 I/O 延遲干擾共識時序。
+    * 貢獻積分僅能轉化為 **GammaBonus**，不與金融價值直接錨定。
 
 ---
 
