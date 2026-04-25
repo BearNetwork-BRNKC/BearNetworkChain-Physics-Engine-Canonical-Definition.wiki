@@ -1,4 +1,3 @@
-# BearNetworkChain 功能規格書
 **BNES v1.1 Semantic Locked Edition**
 
 **文件級別**：CANONICAL SPECIFICATION  
