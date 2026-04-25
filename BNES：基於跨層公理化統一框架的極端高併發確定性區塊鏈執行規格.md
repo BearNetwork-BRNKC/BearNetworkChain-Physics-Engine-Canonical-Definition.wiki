@@ -1,6 +1,6 @@
-# BNES：極致高併發下確定性區塊鏈執行的跨層公理化統一框架
+# BNES：極端高併發下確定性區塊鏈執行的跨層公理化統一框架
 
-**BearNetworkChain 研究團隊**  
+**BearNetworkChain**  
 **2026 年**
 
 ## 摘要
@@ -19,7 +19,7 @@ Bitcoin 在工作量證明假設下引入機率性共識，確保在對抗環境
 ### Ethereum 與 EVM 規格
 Ethereum Yellow Paper 將確定性狀態轉移函數形式化定義於虛擬機器模型之上，其執行語義定義為：
 
-$$ S_{t+1} = \operatorname{EVM}(S_t, Tx_t) $$
+$$ S_{t+1} = \mathrm{EVM}(S_t, Tx_t) $$
 
 ### BFT 與 Tendermint 家族
 拜占庭容錯系統（如 Tendermint 與 HotStuff）在部分同步網路假設下提供確定性最終性。
@@ -36,10 +36,10 @@ $$ System = (EVM, Clique, \Gamma, BNES) $$
 ## 公理核心
 
 ### 執行公理
-$$ S_{t+1} = \operatorname{EVM}(S_t, Tx_t) $$
+$$ S_{t+1} = \mathrm{EVM}(S_t, Tx_t) $$
 
 ### 排序公理
-$$ B_t = \operatorname{Clique}(P_t) $$
+$$ B_t = \mathrm{Clique}(P_t) $$
 
 ### 不變量觀測公理
 $$
