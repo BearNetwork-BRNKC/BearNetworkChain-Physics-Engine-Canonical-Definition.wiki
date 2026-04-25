@@ -1,6 +1,6 @@
 # BNES：極端高併發下確定性區塊鏈執行的跨層公理化統一框架
 
-**BearNetworkChain**  
+**BearNetworkChain 研究團隊**  
 **2026 年**
 
 ## 摘要
