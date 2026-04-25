@@ -46,7 +46,7 @@
 ## 📐 2. 核心公式（Canonical Form）
 
 ```math
-dΓ/dt = -kΓ + ∫_V (ℑ ⊻ F(∂Σ/∂t) - ℰ)\, dV + 2π ∫ Σ(t)\, dψ
+dΓ/dt = -kΓ + ∫_V (ℑ ⊻ F(∂Σ/∂t) - ℰ) dV + 2π ∫ Σ(t) dψ
 ```
 
 ```math
