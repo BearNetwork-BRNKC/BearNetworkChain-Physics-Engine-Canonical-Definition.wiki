@@ -45,13 +45,16 @@
 
 ## 📐 2. 核心公式（Canonical Form）
 
-```math
-dΓ/dt = -kΓ + ∫_V (ℑ ⊻ F(∂Σ/∂t) - ℰ) dV + 2π ∫ Σ(t) dψ
-```
+### 執行公理
+$$ S_{t+1} = \mathrm{EVM}(S_t, Tx_t) $$
 
-```math
-Γ = -kΓ = ∫ (ℑ ⊻ ∂Σ/∂t - ℰ) dV + 2π ∫ Σ(t) dψ
-```
+### 排序公理
+$$ B_t = \mathrm{Clique}(P_t) $$
+
+### 不變量觀測公理
+$$
+\frac{d\Gamma}{dt} = -k\Gamma + \int_V \left( \Im \oplus F\left(\frac{\partial \Sigma}{\partial t}\right) - \mathcal{E} \right) dV + 2\pi \int \Sigma(t) d\psi
+$$
 
 ---
 
