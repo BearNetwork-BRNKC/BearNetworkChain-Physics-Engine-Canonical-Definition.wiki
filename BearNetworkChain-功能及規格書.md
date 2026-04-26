@@ -1,7 +1,7 @@
 # BearNetworkChain BNES Node Runtime 完整總規格報告書
 **報告版本**：v0.2.1.1 Production Freeze 全域總結  
 **報告日期**：2026-04-26  
-**審計範圍**：整個專案（基於 project_structure.md） 
+**審計範圍**：整個專案（基於 project_structure.md）
 **標準遵循**：嚴格遵守 Machine-Checkable Blockchain Execution Specification v1.1 所有規則
 
 ---
