@@ -45,18 +45,29 @@
 
 ## 📐 2. 核心公式（Canonical Form）
 
-### 執行公理
-$$ S_{t+1} = \mathrm{EVM}(S_t, Tx_t) $$
+### 1. 執行公理（Execution Axiom）
+```text
+S(t+1) = EVM(S(t), Tx(t))
+```
 
-### 排序公理
-$$ B_t = \mathrm{Clique}(P_t) $$
+### 2. 排序公理（Ordering Axiom）
+```text
+B(t) = Clique(P(t))
+```
 
-### 不變量觀測公理
-$$
-\frac{d\Gamma}{dt} = -k\Gamma + \int_V \left( \Im \oplus F\left(\frac{\partial \Sigma}{\partial t}\right) - \mathcal{E} \right) dV + 2\pi \int \Sigma(t) d\psi
-$$
+### 3. 不變量觀測公理（Invariant Observation Axiom）
+```text
+dΓ/dt = -kΓ + ∫_V (ℑ ⊻ F(∂Σ/∂t) - ℰ) dV + 2π ∫ Σ(t) dψ
+```
 
 ---
+
+**此三條公理構成 BearNetworkChain 的形式化基礎：**
+- 前兩條定義執行與排序行為  
+- 第三條以物理啟發方式提供執行層不變量觀測
+
+---
+
 
 ## 🧾 3. 符號定義（統一語義層）
 
