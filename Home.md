@@ -57,7 +57,7 @@ B(t) = Clique(P(t))
 
 ### 3. 不變量觀測公理（Invariant Observation Axiom）
 ```text
-dΓ/dt = -kΓ + ∫_V (ℑ ⊻ F(∂Σ/∂t) - ℰ) dV + 2π ∫ Σ(t) dψ
+dΓ/dt = -kΓ + ∫_V (ℑ XOR F(∂Σ/∂t) - ℰ) dV + 2π ∫ Σ(t) dψ
 ```
 
 ---
