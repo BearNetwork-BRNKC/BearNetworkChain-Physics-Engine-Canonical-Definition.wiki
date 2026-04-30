@@ -1,7 +1,9 @@
 # 🚩 Γ Physics Engine — Canonical Definition
 
 **Γ 物理引擎創建者 & 公式創始者**：熊網區塊鏈 (BearNetworkChain) 創辦人 陳霆
+
 **最早提出時間**：2025 年 6 月 19 日
+
 **原始來源**：[https://www.facebook.com/share/p/19cadcMTGo/](https://www.facebook.com/share/p/19cadcMTGo/)
 
 ---
