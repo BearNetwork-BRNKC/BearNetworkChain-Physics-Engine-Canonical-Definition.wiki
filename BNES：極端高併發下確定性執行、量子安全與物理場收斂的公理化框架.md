@@ -1,6 +1,6 @@
 # BearNetworkChain (BRNKC / BNES)
 
-**日期：** 2026 年 4 月  
+**日期：** 2026 年 4 月
 
 **狀態：** Canonical Locked Edition（主意義鎖定）
 
@@ -10,7 +10,7 @@
 
 我們提出 **BNES (Blockchain Network Execution Specification) v1.3**，這是一個跨層公理化框架，在確定性區塊鏈模型下將執行、排序與不變量觀測進行統一。
 
-BNES 引入非侵入式的不變量觀測器（$\Gamma$），用以量化全域執行一致性，而不改變執行語義。我們形式化定義了由執行公理、排序公理、不變量動力學與收斂公理組成的最小公理核心，並在極端高併發工作負載下，展示了 **RF-ZERO（零分配）** 約束下的確定性可重播性、跨節點一致性與系統級收斂。
+BNES 引入非侵入式的不變量觀測器，用以量化全域執行一致性，而不改變執行語義。我們形式化定義了由執行公理、排序公理、不變量動力學與收斂公理組成的最小公理核心，並在極端高併發工作負載下，展示了 **RF-ZERO（零分配）** 約束下的確定性可重播性、跨節點一致性與系統級收斂。
 
 ---
 
@@ -29,7 +29,7 @@ BNES 引入非侵入式的不變量觀測器（$\Gamma$），用以量化全域�
 | 類型 | 核心機制 | 描述 |
 |------|----------|------|
 | **Bitcoin** | Nakamoto Consensus | 在 PoW 假設下引入機率性共識，確保對抗環境中的機率最終性。 |
-| **Ethereum** | EVM Specification | 將確定性狀態轉移函數形式化定義於虛擬機模型：$S_{t+1} = \mathrm{EVM}(S_t, Tx_t)$。 |
+| **Ethereum** | EVM Specification | 將確定性狀態轉移函數形式化定義於虛擬機模型：區塊狀態由當前狀態與交易輸入共同決定。 |
 | **BFT 家族** | Tendermint / HotStuff | 在部分同步網路假設下提供確定性最終性。 |
 | **模組化系統** | Celestia (DAS) | 透過資料可用性取樣將執行層與資料可用性解耦，BNES 在此基礎上強化執行一致性。 |
 
@@ -60,7 +60,7 @@ S_{t+1} = \mathrm{EVM}(S_t, Tx_t)
 $$
 
 - **定義**：狀態轉移的原子性  
-- **目的**：確保狀態 $S$ 僅受受控交易集 $Tx$ 驅動的確定性  
+- **目的**：確保狀態僅受受控交易集驅動的確定性
 
 ---
 
@@ -71,7 +71,7 @@ B_t = \mathrm{Clique}(P_t)
 $$
 
 - **定義**：時間序與空間序的唯一性  
-- **目的**：將待處理池 $P$ 轉化為確定性區塊 $B$  
+- **目的**：將待處理池轉化為確定性區塊
 
 ---
 
@@ -86,7 +86,7 @@ $$
 \end{aligned}
 $$
 
-- **定義**：以物理場理論量化全域一致性演化，其中 $\Gamma$ 為全域不變量標量  
+- **定義**：以物理場理論量化全域一致性演化，其中 Γ 為全域不變量標量
 
 ---
 
@@ -118,7 +118,7 @@ $$
 \Gamma_{\mathrm{final}} = \max(\Gamma_{\mathrm{min}}, \Gamma^*)
 $$
 
-- **目的**：確立觀測場最低保護閾值，維持系統連續性  
+- **目的**：確立觀測場最低保護閾值，維持系統連續性
 
 ---
 
@@ -128,25 +128,25 @@ $$
 \Gamma := \Phi(S_t, Tx_t, B_t, \Pi_t, W_t, P_t)
 $$
 
-- **定義**：$\Gamma$ 為狀態、交易、排序、證明（$\Pi$）、見證（$W$）與政策（$P$）的全域特徵算子  
+- **定義**：Γ 為狀態、交易、排序、證明、見證與政策的全域特徵算子
 
 ---
 
 ## 5. 符號語義 (Notation & Semantics)
 
-- $\Sigma$：狀態流形 (State Manifold)  
-- $\Gamma$：全域不變量標量 (Global Invariant Scalar)  
-- $\Im$：資訊流場 (Information Flux Field)  
-- $F$：拓撲觀測函數 (Topological Observer Function)  
-- $\mathcal{E}$：執行成本泛函 (Execution Cost Functional)  
-- $\sigma$：PQC 簽章原語  
-- $\Pi$：ZK 證明物件  
+- Σ：狀態流形 (State Manifold)
+- Γ：全域不變量標量 (Global Invariant Scalar)
+- ℑ：資訊流場 (Information Flux Field)
+- F：拓撲觀測函數 (Topological Observer Function)
+- 𝓔：執行成本泛函 (Execution Cost Functional)
+- σ：PQC 簽章原語
+- Π：ZK 證明物件
 
 ---
 
 ## 6. 紅旗謂詞系統 (Red Flag Predicates)
 
-系統監控引擎定義 15 項違反謂詞 $RF_i$，觸發確定性防禦行為（REJECT / QUARANTINE / SOFT BLOCK）：
+系統監控引擎定義 15 項違反謂詞，記為 RF_i，觸發確定性防禦行為（REJECT / QUARANTINE / SOFT BLOCK）：
 
 1. **RF-1**：不變量偏離 (Invariant Divergence)  
 2. **RF-2**：RF-ZERO 違規（偵測非預期堆分配，如 `new(big.Int)`）  
@@ -169,16 +169,17 @@ $$
 ## 7. 確定性與可重播性 (Determinism)
 
 - **定理 1（確定性執行）**  
-  在相同輸入 $(S_t, Tx_t)$ 下，EVM 產生唯一狀態轉移 $S_{t+1}$  
+  在相同輸入 S_t 與 Tx_t 下，EVM 產生唯一狀態轉移 S_{t+1}
 
 - **定理 2（排序一致性）**  
-  Clique 在相同 pending 集合下產生唯一排序結果  
+  Clique 在相同 pending 集合下產生唯一排序結果
 
 - **定理 3（不變量一致性）**  
-  所有節點在相同執行軌跡下達成  
-  $$
-  \Gamma_i(t) = \Gamma_j(t)
-  $$
+  所有節點在相同執行軌跡下達成：
+
+$$
+\Gamma_i(t) = \Gamma_j(t)
+$$
 
 ---
 
@@ -188,10 +189,10 @@ $$
 
 在極端測試環境（例如 1.1 億筆交易壓力測試）下，透過消除堆分配（RF-ZERO），系統展現卓越性能：
 
-- **執行效能**：142,518 ns → **2,356 ns**  
-- **內存優化**：**15 allocs/op**  
-- **安全指標**：惡意交易清除率 **99.9872%**  
-- **收斂性**：全節點 $\Gamma$ 穩定性 **100%**  
+- **執行效能**：142,518 ns → **2,356 ns**
+- **內存優化**：**15 allocs/op**
+- **安全指標**：惡意交易清除率 **99.9872%**
+- **收斂性**：全節點 Γ 穩定性 **100%**
 
 ---
 
