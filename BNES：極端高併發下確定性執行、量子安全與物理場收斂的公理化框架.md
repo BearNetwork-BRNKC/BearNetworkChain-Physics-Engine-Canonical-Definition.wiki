@@ -29,9 +29,9 @@ BNES 引入非侵入式的不變量觀測器（$\Gamma$），用以量化全域�
 | 類型 | 核心機制 | 描述 |
 |------|----------|------|
 | **Bitcoin** | Nakamoto Consensus | 在 PoW 假設下引入機率性共識，確保對抗環境中的機率最終性。 |
-| **Ethereum** | EVM Specification | 將確定性狀態轉移函數形式化定義於虛擬機模型：$S_{t+1} = \mathrm{EVM}(S_t, Tx_t)$ |
-| **BFT 家族** | Tendermint / HotStuff | 在部分同步網路假設下提供確定性最終性 |
-| **模組化系統** | Celestia (DAS) | 透過資料可用性取樣將執行層與資料可用性解耦，BNES 在此基礎上強化執行一致性 |
+| **Ethereum** | EVM Specification | 將確定性狀態轉移函數形式化定義於虛擬機模型：$S_{t+1} = \mathrm{EVM}(S_t, Tx_t)$。 |
+| **BFT 家族** | Tendermint / HotStuff | 在部分同步網路假設下提供確定性最終性。 |
+| **模組化系統** | Celestia (DAS) | 透過資料可用性取樣將執行層與資料可用性解耦，BNES 在此基礎上強化執行一致性。 |
 
 ---
 
@@ -78,13 +78,12 @@ $$
 ### 公理 III：不變量動態觀測公理 (Invariant Observation Axiom)
 
 $$
+\begin{aligned}
 \frac{d\Gamma}{dt}
-=
--k\Gamma
-+
-\int_V \left(\Im \oplus F\left(\frac{\partial \Sigma}{\partial t}\right) - \mathcal{E}\right) dV
-+
-2\pi \int \Sigma(t) d\psi
+&= -k\Gamma \\
+&\quad + \int_V \left(\Im \oplus F\left(\frac{\partial \Sigma}{\partial t}\right) - \mathcal{E}\right) dV \\
+&\quad + 2\pi \int \Sigma(t)\, d\psi
+\end{aligned}
 $$
 
 - **定義**：以物理場理論量化全域一致性演化，其中 $\Gamma$ 為全域不變量標量  
@@ -102,13 +101,12 @@ $$
 導出穩態解：
 
 $$
-\Gamma^*
-=
+\Gamma^* =
 \frac{1}{k}
 \left[
 \int_V \left(\Im \oplus F\left(\frac{\partial \Sigma}{\partial t}\right) - \mathcal{E}\right) dV
 +
-2\pi \int \Sigma(t) d\psi
+2\pi \int \Sigma(t)\, d\psi
 \right]
 $$
 
