@@ -1,8 +1,11 @@
 # BearNetworkChain SDK 抗量子攻擊與語義完整性審計報告
 
 **版本**：v1.3.0-Hardened
+
 **審計日期**：2026-05-01
+
 **狀態**：通過 (Passed)
+
 **標準依據**：BearNetworkChain Execution Specification (BNES) v1.3
 
 ---
