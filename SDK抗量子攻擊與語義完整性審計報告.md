@@ -58,11 +58,15 @@
 ## 5. 簽證印信 (Digital Visa)
 
 **審計執行機構**：Antigravity Protocol Laboratory
-**首席安全架構師 (Lead Auditor)**：`Antigravity-AI (Go Engineering Specialist)`
+
+**首席安全架構師 (Lead Auditor)**：`Go Engineering Specialist`
+
 **時間戳 (Timestamp)**：`2026-05-01 02:45:12 UTC+8`
 
 ```text
 [ ANTI-GRAVITY PROTOCOL SEAL ]
+
 Verification Hash: 0x8b3f2c...d57e91 (Derived from SDK v1.3.0 Source)
+
 Status: [ SECURE | HARDENED | RF-ZERO ]
 ```
