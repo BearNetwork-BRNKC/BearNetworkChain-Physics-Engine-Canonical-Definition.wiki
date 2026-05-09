@@ -1,5 +1,11 @@
+## BNES Gamma Engine - core/gamma_engine.go
+
+```go
 // core/gamma_engine.go
-// BNES v1.1 — Γ 物理引擎（Zero-Allocation Final Edition）
+// BNES v1.3 — Γ 物理引擎（Zero-Allocation Final Edition）
+//
+// // core/gamma_engine.go
+// BNES v1.3 — Γ 物理引擎（Zero-Allocation Final Edition）
 //
 // 物理約束（硬性，不可違反）：
 //   1. Zero-Allocation：所有計算暫存區在 NewGammaEngine() 時一次性預配置於 Heap，
