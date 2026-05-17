@@ -25,20 +25,20 @@
 ```mermaid
 graph TD
     subgraph pqc["PQC Domain (Dilithium-v3)"]
-        A["抗量子私鑰 (sk)"] -->|ML-DSA-87 簽署| B["PQC 簽名 (sig)"]
-        B -->|矩陣多項式運算| C["2048 個多項式關係式 (Evaluated Polynomials)"]
+        A["抗量子私鑰 (sk)"] -->|"ML-DSA-87 簽署"| B["PQC 簽名 (sig)"]
+        B -->|"矩陣多項式運算"| C["2048 個多項式關係式 (Evaluated Polynomials)"]
     end
 
     subgraph conv["Convergence Layer (zk_witness_provider.go)"]
-        C -->|零分配 O(1) 原地裝填| D["WitnessBuffer (連續定址陣列)"]
+        C -->|"零分配 O(1) 原地裝填"| D["WitnessBuffer (連續定址陣列)"]
     end
 
     subgraph zk["ZK Domain (Halo2 Circuit)"]
-        D -->|對齊 2048 個 Witness 槽位| E["Halo2 Region & Gates (halo2_adapter.go)"]
-        E -->|生成無狀態 ZK 證明| F["ProofEnvelope (證明信封 Pi)"]
+        D -->|"對齊 2048 個 Witness 槽位"| E["Halo2 Region & Gates (halo2_adapter.go)"]
+        E -->|"生成無狀態 ZK 證明"| F["ProofEnvelope (證明信封 Pi)"]
     end
 
-    F -->|物理壓縮傳輸| G["輕客戶端 / 狀態處理器 (秒級驗證)"]
+    F -->|"物理壓縮傳輸"| G["輕客戶端 / 狀態處理器 (秒級驗證)"]
 ```
 
 ### 1. 多項式維度映射 (Polynomial Dimension Mapping)
