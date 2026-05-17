@@ -41,6 +41,7 @@ graph TD
 ```
 
 ### 1. 多項式維度映射 (Polynomial Dimension Mapping)
+
 在 [`core/zk_witness_provider.go`]中，系統精確地將 **ML-DSA-87** 的多項式向量空間，對齊到 **Halo2 (KZG-Backend)** 的約束電路 Witness 槽位中：
 
 * **`PolyDegree = 256`**：Dilithium 的多項式次數（deg = 256）。
@@ -168,7 +169,6 @@ sequenceDiagram
 ```
 
 ### 2. 徹底消滅 GC (Garbage Collection) 的 Stop-The-World 卡頓
-
 * **傳統瓶頸**：Go 語言的垃圾回收器（GC）在大規模分配小對象時會引發 STW。如果每個 PQC 簽名在解碼與運算時都動態調用 `make()` 與 `append()` 分配數千個 slice 對象，在大壓力高 TPS 下，GC 會頻繁爆發，使節點瞬間卡死。
 
 * **物理防線**：
@@ -264,7 +264,7 @@ func (p *ZKWitnessProvider) CalculateZKEfficiencyLoss(constraints uint64, verify
 ## 🏆 九、 結論：抗量子輕客戶端時代的物理防線
 
 BearNetwork v1.3 的 **Quantum-ZK 收斂層** 是一次引領密碼學工程風潮的偉大實踐。
-It 成功地通過將格子密碼學的 2,048 維多項式運算原地降維並收斂至 Halo2 的 ZK 電路，成功解決了抗量子公鏈「儲存爆炸」與「算力飢餓」的世紀工程難題。
+它成功地通過將格子密碼學的 2,048 維多項式運算原地降維並收斂至 Halo2 的 ZK 電路，成功解決了抗量子公鏈「儲存爆炸」與「算力飢餓」的世紀工程難題。
 
 這套設計不僅讓主網節點具備了後量子的極速驗證能力，更為未來的**抗量子輕客戶端（LCVL）**與**行動端極速跨鏈驗證**奠定了最堅實的密碼學地基。
-輕客戶端無需下載龐大的 PQC 原始簽名，僅需驗證輕量級的 ZK 證明信封，就能享有等同於共識層的 L5 抗量子物理防禦！
+輕客戶端無需下載龐大的 PQC 原始簽名，僅需驗證輕量級的 ZK 證明信封，就能享有等同於共識層的 L5 抗量子物理防禦！**用戶在手機上只需驗證一個幾百 bytes 的 ZK Proof + FIC，就能同時確認 PQC 簽名合法性與查詢結果的物理必然性。**
