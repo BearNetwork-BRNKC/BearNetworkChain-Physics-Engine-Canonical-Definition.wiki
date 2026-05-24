@@ -1527,5 +1527,5 @@ with PQC trust-root authentication, ZK verifiable computation,
 Clique deterministic ordering, Γ invariant observation,
 and BNES formal correctness validation.
 ```
-
+https://doi.org/10.5281/zenodo.20369740
 ---
