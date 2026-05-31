@@ -8,7 +8,7 @@
 
 **聯絡信箱 (Email)**：bnkt@bearnetwork.net
 
-**Canonical DOI**: [10.5281/zenodo.20369740]Chen, T. (2026). BearNetworkchain Execution Specification. Zenodo. https://doi.org/10.5281/zenodo.20369740
+**Canonical DOI**: [[10.5281/zenodo.20369740](https://doi.org/10.5281/zenodo.20369740)]Chen, Ting. (2026). BearNetworkchain Execution Specification. Zenodo. 
 
 
 # （Canonical Locked Edition / PQC + ZK Convergence / Symbol Ontology Included）
